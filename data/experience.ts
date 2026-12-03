@@ -12,12 +12,34 @@ export interface ExperienceItem {
   subsections?: ExperienceSubsection[];
 }
 
-export const experience: ExperienceItem[] = [
+export const experience: ExperienceItem[] = [  {
+    role: "Digital Marketing Executive",
+    org: "CityNest",
+    duration: "Oct 2026 – Present",
+    subsections: [
+      {
+        title: "Brand & Content Strategy",
+        responsibilities: [
+          "Contribute to CityNest’s brand positioning, messaging, and visual identity for its long-term apartment rental business.",
+          "Identify target renter segments and develop content themes around rental advice, apartment features, and nearby amenities.",
+          "Develop content pillars and monthly editorial calendars to support brand awareness.",
+        ],
+      },
+      {
+        title: "Social Media & Performance Planning",
+        responsibilities: [
+          "Set up and develop CityNest’s Facebook and LinkedIn pages, adapting post concepts, copy, and formats for each channel.",
+          "Prepare post copy and visual references for internal review.",
+          "Define brand awareness KPIs and plan how to track channel performance.",
+        ],
+      },
+    ],
+  },
   {
     role: "Executive Assistant / Business Operations",
     org: "Comacpro Global Pte. Ltd.",
     location: "Hanoi, Vietnam",
-    duration: "2026 – Present",
+    duration: "Jan – Jun 2026",
     subsections: [
       {
         title: "Digital Marketing",
